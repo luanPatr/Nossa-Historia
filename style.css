@@ -1,0 +1,240 @@
+/* =============================== */
+/* 🌹 ESTILO PRINCIPAL DA LINHA DO TEMPO 🌹 */
+/* =============================== */
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff5f7;
+    margin: 0;
+    padding: 0;
+    color: #444;
+}
+
+header {
+    text-align: center;
+    background: linear-gradient(135deg, #ff99aa, #ffd1dc);
+    color: white;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 2.8em;
+    margin-bottom: 0;
+}
+
+header h2 {
+    margin-top: 5px;
+    font-weight: 400;
+}
+
+/* Linha central */
+.timeline-container {
+    position: relative;
+    max-width: 1200px;
+    margin: 50px auto;
+}
+
+.timeline-container::after {
+    content: '';
+    position: absolute;
+    width: 6px;
+    background-color: #ff99aa;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    margin-left: -3px;
+}
+
+/* Itens da timeline */
+.timeline-item {
+    padding: 10px 40px;
+    position: relative;
+    background-color: inherit;
+    width: 50%;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 1s ease;
+}
+
+/* Animação aparece ao rolar */
+.timeline-item.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.timeline-item.left { left: 0; }
+.timeline-item.right { left: 50%; }
+
+/* Bolinhas na linha central */
+.timeline-item::after {
+    content: '';
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    right: -17px;
+    background-color: white;
+    border: 4px solid #ff99aa;
+    top: 15px;
+    border-radius: 50%;
+    z-index: 1;
+}
+.timeline-item.right::after { left: -17px; }
+
+/* Bloco de conteúdo */
+.timeline-content {
+    padding: 20px 30px;
+    background-color: #fff0f5;
+    position: relative;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* ============================= */
+/* 💞 PADRONIZAÇÃO DAS IMAGENS 💞 */
+/* ============================= */
+.timeline-content img {
+    width: 100%;
+    max-width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ============================= */
+/* 💕 CONTADOR DE DIAS 💕 */
+/* ============================= */
+#contador {
+    text-align: center;
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #ff4d6d;
+    margin: 30px 0;
+    background-color: #fff0f5;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(255, 100, 150, 0.3);
+}
+
+.heart {
+    color: #ff4d6d;
+    font-size: 1.5em;
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.3); }
+    100% { transform: scale(1); }
+}
+
+/* ============================= */
+/* 🎵 BOTÃO DE MÚSICA 🎵 */
+/* ============================= */
+#player {
+    text-align: center;
+    margin: 20px 0;
+}
+
+#playButton {
+    background-color: #ff99aa;
+    border: none;
+    color: white;
+    padding: 12px 25px;
+    font-size: 1em;
+    border-radius: 25px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(255, 100, 150, 0.4);
+    transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+#playButton:hover {
+    transform: scale(1.05);
+    background-color: #ff7a9c;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+    background-color: #ffe6ee;
+    margin-top: 50px;
+}
+/* 💌 Mensagem especial */
+#mensagem-especial {
+    background: linear-gradient(135deg, #ffe6eb, #fff8fa);
+    color: #4a4a4a;
+    text-align: center;
+    padding: 40px 20px;
+    border-radius: 20px;
+    margin: 50px auto;
+    max-width: 800px;
+    box-shadow: 0 4px 20px rgba(255, 153, 170, 0.3);
+    animation: fadeIn 2s ease-in-out;
+}
+
+#mensagem-especial p {
+    font-size: 1.2em;
+    line-height: 1.8em;
+    font-family: 'Georgia', serif;
+    color: #444;
+    text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.6);
+}
+
+/* ✨ Animação suave de entrada */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* 🌸 Galeria de fotos */
+#galeria {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #fff0f5;
+    border-radius: 20px;
+    margin: 50px auto;
+    max-width: 1000px;
+    box-shadow: 0 4px 20px rgba(255, 153, 170, 0.3);
+    animation: fadeIn 2s ease-in-out;
+}
+
+#galeria h2 {
+    font-size: 2em;
+    color: #ff6f91;
+    margin-bottom: 20px;
+    font-family: 'Dancing Script', cursive;
+}
+
+.galeria-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.galeria-container img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    cursor: pointer;
+}
+
+/* Efeito suave ao passar o mouse */
+.galeria-container img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(255, 153, 170, 0.5);
+}
